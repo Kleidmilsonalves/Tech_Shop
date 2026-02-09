@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema Base do Aplicativo (Claro) -->
+    <style name="Theme.Test" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Cores Primárias -->
+        <item name="colorPrimary">@color/accent_blue</item>
+        <item name="android:colorBackground">@color/background_light</item>
+
+        <!-- Cores de Texto -->
+        <item name="android:textColorPrimary">@color/text_primary_light</item>
+        <item name="android:textColorSecondary">@color/text_secondary_light</item>
+
+        <!-- Cor da Barra de Status -->
+        <item name="android:statusBarColor">@color/background_light</item>
+        <item name="android:windowLightStatusBar">true</item> <!-- Deixa os ícones da barra de status escuros -->
+    </style>
+</resources>
